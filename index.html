@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaultStreet - Catálogo Vintage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="contenedor">
+            <div class="marca">
+                <h1>VaultStreet</h1>
+                <p>Catálogo de ropa vintage, streetwear y zapatillas</p>
+            </div>
+            <div class="controles">
+                <form action="#" method="get" class="form-idioma">
+                    <label for="idioma">Idioma:</label>
+                    <select id="idioma" name="idioma">
+                        <option value="es" selected>Español</option>
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="de">Deutsch</option>
+                        <option value="pt">Português</option>
+                    </select>
+                </form>
+                <button type="button" class="boton">
+                    <i class="fa-solid fa-bookmark"></i> Mi Lista (0)
+                </button>
+            </div>
+            <div class="limpiar"></div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="contenedor">
+            <ul>
+                <li><a href="#zapatillas">Zapatillas</a></li>
+                <li><a href="#chaquetas">Chaquetas</a></li>
+                <li><a href="#sudaderas">Sudaderas</a></li>
+                <li><a href="#vintage">Camisetas Vintage</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#sugerencias">Sugerencias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="contenedor">
+
+        <section id="buscador" class="bloque">
+            <h2><i class="fa-solid fa-magnifying-glass"></i> Buscador de prendas</h2>
+            <form action="#" method="get" class="form-buscador">
+                <input type="text" name="buscar" placeholder="Buscar marca o modelo...">
+                <select name="epoca" class="selector-epoca" title="Filtra por década">
+                    <option value="">Todas las épocas</option>
+                    <option value="80s">Años 80</option>
+                    <option value="90s">Años 90</option>
+                    <option value="2000s">Años 2000</option>
+                </select>
+                <select name="estado">
+                    <option value="">Cualquier estado</option>
+                    <option value="nuevo">Nuevo</option>
+                    <option value="usado">Vintage usado</option>
+                </select>
+                <button type="submit" class="boton">Buscar</button>
+            </form>
+        </section>
+
+        <section id="catalogo" class="bloque">
+            <h2>Catálogo disponible</h2>
+
+            <article id="zapatillas" class="tarjeta">
+                <div class="hueco-imagen">Imagen: Air Jordan 1 (1985)</div>
+                <h3>Air Jordan 1 High (1985)</h3>
+                <p>Zapatilla clásica de baloncesto en cuero original.</p>
+                <button type="button" class="boton">
+                    <i class="fa-solid fa-plus"></i> Añadir a mi lista
+                </button>
+            </article>
+
+            <article id="chaquetas" class="tarjeta">
+                <div class="hueco-imagen">Imagen: Carhartt Detroit (1993)</div>
+                <h3>Carhartt Detroit Jacket (1993)</h3>
+                <p>Chaqueta de lona resistente con cuello de pana.</p>
+                <button type="button" class="boton">
+                    <i class="fa-solid fa-plus"></i> Añadir a mi lista
+                </button>
+            </article>
+
+            <article id="vintage" class="tarjeta">
+                <div class="hueco-imagen">Imagen: Camiseta Nirvana (1993)</div>
+                <h3>Camiseta Nirvana Tour (1993)</h3>
+                <p>Camiseta vintage de algodón grueso con desgaste original.</p>
+                <button type="button" class="boton">
+                    <i class="fa-solid fa-plus"></i> Añadir a mi lista
+                </button>
+            </article>
+
+            <article id="sudaderas" class="tarjeta">
+                <div class="hueco-imagen">Imagen: Sudadera Nike Vintage</div>
+                <h3>Sudadera Nike 90s</h3>
+                <p>Sudadera oversize con logo bordado en el pecho.</p>
+                <button type="button" class="boton-deshabilitado" disabled>
+                    No disponible
+                </button>
+            </article>
+
+            <div class="limpiar"></div>
+        </section>
+
+        <section id="contacto" class="bloque">
+            <h2><i class="fa-solid fa-location-dot"></i> Contacto y oficinas</h2>
+            <p><strong>Sede central:</strong> Calle de la Moda Urbana 42, Madrid.</p>
+            <p><strong>Oficina de información:</strong> Carrer dels Tallers 18, Barcelona.</p>
+            <p><strong>Email:</strong> <a href="mailto:info@vaultstreet.com">info@vaultstreet.com</a></p>
+
+            <table class="tabla-horarios">
+                <caption>Horarios de atención al público</caption>
+                <tr>
+                    <th>Oficina</th>
+                    <th>Días</th>
+                    <th>Horario</th>
+                </tr>
+                <tr>
+                    <td>Madrid (Sede central)</td>
+                    <td>Lunes a Viernes</td>
+                    <td>10:00 - 20:00</td>
+                </tr>
+                <tr>
+                    <td>Madrid (Sede central)</td>
+                    <td>Sábados</td>
+                    <td>10:30 - 14:30</td>
+                </tr>
+                <tr>
+                    <td>Barcelona (Información)</td>
+                    <td>Lunes a Viernes</td>
+                    <td>10:00 - 19:30</td>
+                </tr>
+                <tr>
+                    <td>Barcelona (Información)</td>
+                    <td>Sábados</td>
+                    <td>11:00 - 14:00</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="sugerencias" class="bloque">
+            <h2><i class="fa-solid fa-envelope"></i> Buzón de sugerencias</h2>
+            <form action="#" method="post" class="form-sugerencias">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                <label for="mensaje">Sugerencia:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu sugerencia..." required></textarea>
+
+                <button type="submit" class="boton">Enviar sugerencia</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="contenedor">
+            <p>
+                <a href="#catalogo">Mapa del sitio</a> |
+                <a href="#contacto">Contacto</a> |
+                <a href="#sugerencias">Sugerencias</a>
+            </p>
+            <p class="texto-pie">2026 VaultStreet</p>
+        </div>
+    </footer>
+
+</body>
+</html>
